@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ApexPlanet Task 2</title>
+
+<link rel="stylesheet" href="style.css">
+
+<link
+href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css"
+rel="stylesheet">
+</head>
+
+<body>
+
+<header>
+
+<h1>ApexPlanet Internship</h1>
+<p>Intermediate HTML • CSS • JavaScript</p>
+
+</header>
+
+<div class="container">
+
+<section class="contact">
+
+<h2>Contact Form</h2>
+
+<form id="contactForm">
+
+<div class="input-group">
+<label>Full Name</label>
+<input type="text" id="name">
+<small></small>
+</div>
+
+<div class="input-group">
+<label>Email</label>
+<input type="email" id="email">
+<small></small>
+</div>
+
+<div class="input-group">
+<label>Phone</label>
+<input type="text" id="phone">
+<small></small>
+</div>
+
+<div class="input-group full">
+<label>Message</label>
+<textarea id="message"></textarea>
+<small></small>
+</div>
+
+<button type="submit">Send Message</button>
+
+</form>
+
+</section>
+
+<section class="todo">
+
+<h2>My Tasks</h2>
+
+<div class="task-box">
+
+<input
+type="text"
+id="taskInput"
+placeholder="Enter task...">
+
+<button id="addBtn">
+<i class="fa-solid fa-plus"></i>
+</button>
+
+</div>
+
+<ul id="taskList"></ul>
+
+</section>
+
+</div>
+
+<script src="script.js"></script>
+
+</body>
+</html>
